@@ -6,7 +6,7 @@
 
 ## The Event
 
-Our robot has to go around the figure eight path 5 times without leaving the path. It starts in a square and has to finish in that same square. When it finishes, it says "I am the winner" and flashes multicolored lights for 5 seconds.
+Our robot has to drive through a maze made of blue tape on the floor. It starts on the yellow square facing the way the arrow points, and it has to get to the X at the end without crossing any of the tape lines.
 
 ## Our Group (4 Guys 1 Computer)
 
@@ -19,22 +19,22 @@ Our robot has to go around the figure eight path 5 times without leaving the pat
 
 ## How the Code Works
 
-Four slow rolls at different angles make one lap of the figure eight. A loop block repeats the lap 5 times.
+Four slow rolls at different angles follow the lanes of the maze to the X. The low speeds (25 and 30) keep the robot in the narrow lanes.
 
 | Step | Block | What it does |
 |---|---|---|
-| 1 | loop 5 times | Repeats the lap 5 times |
-| 2 | roll 10° at 25 speed for 1.7s | Lap part 1 |
-| 3 | roll 342° at 30 speed for 2.8s | Lap part 2 |
-| 4 | roll 326° at 25 speed for 1.5s | Lap part 3 |
-| 5 | roll 26° at 25 speed for 3.4s | Lap part 4, back to the start |
-| 6 | stop | Stops in the start square |
-| 7 | speak "I am the winner" | Finish |
-| 8 | main LED colors for 5 seconds | Finish lights |
+| 1 | roll 10° at 25 speed for 1.7s | First lane, a little right |
+| 2 | roll 342° at 30 speed for 2.8s | Angle left through the narrow part |
+| 3 | roll 326° at 25 speed for 1.5s | Keep going left |
+| 4 | roll 26° at 25 speed for 3.4s | Angle right to the X |
 
 ## How to Run It
 
-Place the robot in the start square, tap **Aim** in Sphero Edu and point the blue tail light toward you so 0° points along the start of the path, then tap **Start**.
+Place the robot on the yellow start square, tap **Aim** in Sphero Edu and point the blue tail light toward you so 0° points the way the tape arrow points, then tap **Start**.
+
+## Test Run (12/21/26)
+
+Stayed inside the maze the whole run and ended near the X. Video: `Accuracy_Run_Video.mp4`. Sensor data: `Accuracy_Sensor_Data.png`.
 
 ## Files
 
@@ -43,3 +43,5 @@ Place the robot in the start square, tap **Aim** in Sphero Edu and point the blu
 | Sprint2_Accuracy_Design_Document.docx | System Design Document |
 | Accuracy_Flowchart.drawio / .png | Flowchart made in draw.io |
 | Accuracy_Gantt.png | Gantt chart |
+| Accuracy_Sensor_Data.png | Live Sensor Data from our test run |
+| Accuracy_Run_Video.mp4 | Video of our test run |
