@@ -34,7 +34,7 @@ Place the robot on the yellow start square, tap **Aim** in Sphero Edu and point 
 
 ## Test Run (12/21/26)
 
-Stayed inside the maze the whole run and ended near the X. Video: `Accuracy_Run_Video.mp4`. Sensor data: `Accuracy_Sensor_Data.png`.
+Stayed inside the maze the whole run and ended near the X. Video: `Accuracy_Run_Video.mp4`. Sensor data: `Accuracy.png`.
 
 ## Files
 
@@ -43,5 +43,5 @@ Stayed inside the maze the whole run and ended near the X. Video: `Accuracy_Run_
 | Sprint2_Accuracy_Design_Document.docx | System Design Document |
 | Accuracy_Flowchart.drawio / .png | Flowchart made in draw.io |
 | Accuracy_Gantt.png | Gantt chart |
-| Accuracy_Sensor_Data.png | Live Sensor Data from our test run |
+| Accuracy.png | Live Sensor Data from our test run |
 | Accuracy_Run_Video.mp4 | Video of our test run |
